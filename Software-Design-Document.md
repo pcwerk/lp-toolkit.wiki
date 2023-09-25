@@ -98,14 +98,14 @@ Each significant strategy employed should probably be discussed in its own subse
 ## 4. System Architecture
 This section should provide a high-level overview of how the functionality and responsibilities of the system were partitioned and then assigned to subsystems or components. Don't go into too much detail about the individual components themselves (there is a subsequent section for detailed component descriptions). The main purpose here is to gain a general understanding of how and why the system was decomposed, and how the individual parts work together to provide the desired functionality.
 
-> image to be here looks like this: -----> Level 0 DFD ------>
+![Level 0 DFD](https://github.com/pcwerk/lp-toolkit/assets/64550798/c7fc4624-0101-4d58-a392-8ebd74fa8f5e)
 
 This is where the level 0 DFD will probably work best.
 
 At the top-most level, describe the major responsibilities that the software must undertake and the various roles that the system (or portions of the system) must play. Describe how the system was broken down into its modules/components/subsystems (identifying each top-level modules/component/subsystem and the roles/responsibilities assigned to it).
 Each subsection (i.e. “4.1.3 The ABC Module”) of this section will refer to or contain a detailed description of a system software component. 
 
-> image to be here will add when I figure it out
+![Level 1 Data Flow Diagrams (DFD) and Control Flow Diagrams (CFD) should probably go here](https://github.com/pcwerk/lp-toolkit/assets/64550798/01b3db5d-231b-451f-89f6-705348926fe2)
 
 Level 1 Data Flow Diagrams (DFD) and Control Flow Diagrams (CFD) should probably go here.
 
