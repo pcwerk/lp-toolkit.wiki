@@ -50,10 +50,11 @@ Provide definitions for any relevant terms, acronyms, and abbreviations that are
 
 ### 1.5 References
 This section should provide the following:
-A complete list of all documents referenced in the SRS.
-A complete list of any Web addresses referenced in the SRS.
-For each reference mention the title, author, version number, date, and the source or location of the reference.
-Generally you should provide enough information for each reference so the reader of the SRS can easily obtain copies of these references.
+
+* A complete list of all documents referenced in the SRS.
+* A complete list of any Web addresses referenced in the SRS.
+* For each reference mention the title, author, version number, date, and the source or location of the reference.
+* Generally you should provide enough information for each reference so the reader of the SRS can easily obtain copies of these references.
 
 References may include items such as: user interface style guides, contracts, standards, other SRS documents, use case documents, supplemental documents that were researched while writing this SRS or while designing the software.
 
@@ -64,9 +65,9 @@ This section explains the general facts that affect the software and its require
 
 ### 2.1 System Analysis
 This section should describe the overall problem the software is design to solve, and the general approach identified or selected to solve it. In particular, this section should:
-Define and articulate the goals of the project.
-Present an analysis which identifies all major technical hurdles associated with carrying the project through to completion.
-Identify the solutions to overcome the technical hurdles.
+* Define and articulate the goals of the project.
+* Present an analysis which identifies all major technical hurdles associated with carrying the project through to completion.
+* Identify the solutions to overcome the technical hurdles.
 
 ### 2.2 Product Perspective
 This section should show how the software may relate to other products.  If the software is completely independent of any other products / systems, you should also mention that here.  
@@ -139,60 +140,67 @@ This section contains all of the necessary software requirements with enough det
 The biggest thing to remember is that this section is for the software developers (technical people) while the previous sections were for the customers / non-technical people.
 Also remember that this is not HOW things will be implemented, but WHAT will be implemented.
 Requirements should be written according to the following:
-Specific requirements should be correct, unambiguous, complete, consistent, ranked for importance and / or stability, verifiable, modifiable, and traceable.
-Specific requirements should be cross-referenced to earlier documents that are relevant.
-All requirements should be uniquely identifiable using a consistent numbering system, i.e. 1.1, 1.2, 1.1.2, and so on.
-Requirements should be organized in a logical manner to provide the most readability.
-Use the following format for each requirement:
-The system shall... (this means this requirement is mandatory).
-The system should... (this means a desired feature, but may be delayed until later).
-This system may... (A optional, nice-to-have feature that might not be implemented).
+* Specific requirements should be correct, unambiguous, complete, consistent, ranked for importance and / or stability, verifiable, modifiable, and traceable.
+* Specific requirements should be cross-referenced to earlier documents that are relevant.
+* All requirements should be uniquely identifiable using a consistent numbering system, i.e. 1.1, 1.2, 1.1.2, and so on.
+* Requirements should be organized in a logical manner to provide the most readability.  
+
+Use the following format for each requirement:  
+The system shall... (this means this requirement is mandatory).  
+The system should... (this means a desired feature, but may be delayed until later).  
+This system may... (A optional, nice-to-have feature that might not be implemented).  
 Remember to number each requirement for traceability.  Use a system such as 1.1, 1.1.1, 1.1.2.1, and so on.  Each requirement need to be testable.  Avoid statements that are general and vague such as "The system shall be easy to use."  or "The system shall be developed using good software engineering practices."
+
 Do not include examples.  Remember that this is a specification and the designer should be able to read this and build the system without having to bother the customer again.  Every minute detail must be documented here.
+
 EVERYTHING in section 4 must be written following the above guidelines.
 
 ### 4.1 Functional Requirements
 Functional requirements define the fundamental actions that must take place in the software in accepting and processing the inputs and in processing and generating the outputs.  These are generally listed as “shall” statements starting with "The system shall…”  
+
 These include:
-Validity checks on the inputs
-Exact sequence of operations
-Responses to abnormal situation, including
-◦ Overflow
-◦ Communication facilities
-◦ Error handling and recovery
-Effect of parameters
-Relationship of outputs to inputs, including
-◦ Input/Output sequences
-◦ Formulas for input to output conversion
+* Validity checks on the inputs
+* Exact sequence of operations
+* Responses to abnormal situation, including
+    - Overflow
+    - Communication facilities
+    - Error handling and recovery
+* Effect of parameters
+* Relationship of outputs to inputs, including
+    - Input/Output sequences
+    - Formulas for input to output conversion
 
 It may be appropriate to partition the functional requirements into sub-functions or sub-processes.  This does not imply that the software design will also be partitioned that way.
 This section should be as detailed as possible, again, listing WHAT your software is going to do, not HOW you are going to accomplish it.
 
 ### 4.2 External Interface Requirements
 This contains a detailed description of all inputs into and outputs from the software system.  It complements the interface descriptions in section 3 but does not repeat information there. Remember section 3 presents information oriented to the customer/user while section 4 is oriented to the developer.
-It contains both content and format as follows:
-Name of item
-Description of purpose
-Source of input or destination of output
-Valid range, accuracy and/or tolerance
-Units of measure
-Timing
-Relationships to other inputs/outputs
-Screen formats/organization
-Window formats/organization
-Data formats
-Command formats
-End messages
+
+It contains both content and format as follows:  
+* Name of item
+* Description of purpose
+* Source of input or destination of output
+* Valid range, accuracy and/or tolerance
+* Units of measure
+* Timing
+* Relationships to other inputs/outputs
+* Screen formats/organization
+* Window formats/organization
+* Data formats
+* Command formats
+* End messages
 
 ### 4.3 Logical Database Requirements
 This section specifies the logical requirements for any information that is to be placed into a database.  
+
 This may include:
-Types of information used by various functions
-Frequency of use
-Accessing capabilities
-Data entities and their relationships
-Integrity constraints
-Data retention requirements
+* Types of information used by various functions
+* Frequency of use
+* Accessing capabilities
+* Data entities and their relationships
+* Integrity constraints
+* Data retention requirements
+
 If the customer provided you with data models, those can be presented here.  ER diagrams (or static class diagrams) can be useful here to show complex data relationships.  Remember a diagram is worth a thousand words of confusing text.
 
 ### 4.4 Design Constraints
@@ -202,12 +210,14 @@ Specify design constraints that can be imposed by other standards, hardware limi
 ## 5. Other Nonfunctional Requirements
 ### 5.1 Performance Requirements
 This section specifies any numerical / statistical requirements imposed on the software such as:
-The number of terminals to be supported
-The number of simultaneous users to be supported
-Amount and type of information to be handled
+
+* The number of terminals to be supported
+* The number of simultaneous users to be supported
+* Amount and type of information to be handled
+
 Dynamic numerical requirements may include, for example, the numbers of transactions and tasks and the amount of data to be processed within certain time periods for both normal and peak workload conditions.
 All of these requirements should be stated in measurable terms. For example, "95% of the transactions shall be processed in less than 1 second" rather than, "An operator shall not have to wait for the transaction to complete."
-(Note:  Numerical limits applied to one specific functional requirement are normally specified as part of that requirement and should be listed in section 4.  This part is more for performance / statistical requirements imposed on the entire system as a whole.)
+> (Note:  Numerical limits applied to one specific functional requirement are normally specified as part of that requirement and should be listed in section 4.  This part is more for performance / statistical requirements imposed on the entire system as a whole.)
 
 ### 5.2 Safety Requirements
 Specify those requirements that are concerned with possible loss, damage, or harm that could result from the use of the product. Define any safeguards or actions that must be taken, as well as actions that must be prevented. Refer to any external policies or regulations that state safety issues that affect the product’s design or use. Define any safety certifications that must be satisfied.
