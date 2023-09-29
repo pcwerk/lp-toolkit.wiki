@@ -174,5 +174,5 @@ _Cautions:_
 
 ***
 
-### _Conclusion:_<br>
+### _Conclusion:_
 Running an LLM locally ensures your data isn't handled by external applications, thus ensuring privacy to the full extent. A common issue with open source LLMs is their processing limitations as for most LLMs may require 16GB of RAM to run smoothly, thus it is dependent on your hardware; though the tools to acquire open source LLMs is surprisingly simple. Local models may not be as accurate as some online options, but they offer valuable insights into how LLMs work and their limitations. Open source models are expected to improve, potentially closing the gap with commercial counterparts. With this, it can provide insight on where to navigate future LLMs frameworks. 
