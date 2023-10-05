@@ -1,4 +1,4 @@
-References Front-End - [Build not successful #2](https://github.com/pcwerk/lp-toolkit/issues/2) & [Need build instructions for Docker #3](https://github.com/pcwerk/lp-toolkit/issues/3) & [Basic Front-End UI #9](https://github.com/pcwerk/lp-toolkit/issues/9)
+References [Build not successful #2](https://github.com/pcwerk/lp-toolkit/issues/2) & [Need build instructions for Docker #3](https://github.com/pcwerk/lp-toolkit/issues/3) & [Basic Front-End UI #9](https://github.com/pcwerk/lp-toolkit/issues/9)
 # Issue 2
 [pcwerk](https://github.com/pcwerk) : 
 > @shant01 seems like build has an issue
