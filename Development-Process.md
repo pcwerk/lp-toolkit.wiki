@@ -1,4 +1,3 @@
-# Development Process
 ## Coding Team
 * commit code
 * make poll request
