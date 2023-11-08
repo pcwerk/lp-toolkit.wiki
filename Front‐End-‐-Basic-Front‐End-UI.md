@@ -1,5 +1,5 @@
 References [Build not successful #2](https://github.com/pcwerk/lp-toolkit/issues/2) & [Need build instructions for Docker #3](https://github.com/pcwerk/lp-toolkit/issues/3) & [Basic Front-End UI #9](https://github.com/pcwerk/lp-toolkit/issues/9)
-# Issue 2
+# [Build not successful #2](https://github.com/pcwerk/lp-toolkit/issues/2)
 [pcwerk](https://github.com/pcwerk) : 
 > @shant01 seems like build has an issue
 > ![image](https://github.com/pcwerk/lp-toolkit/assets/64550798/fc2acd8f-a0be-4bfd-b205-4d3efee0c658)
@@ -19,7 +19,7 @@ References [Build not successful #2](https://github.com/pcwerk/lp-toolkit/issues
 > Documented wiki  
 > Related to https://github.com/pcwerk/lp-toolkit/issues/9
 
-# Issue 3
+# [Need build instructions for Docker #3](https://github.com/pcwerk/lp-toolkit/issues/3)
 [pcwerk](https://github.com/pcwerk) : 
 > It's not clear that the README.md contains docker instruction
 
@@ -29,10 +29,19 @@ References [Build not successful #2](https://github.com/pcwerk/lp-toolkit/issues
 > **run image**   ```docker run -p 3000:3000 --rm lp-toolkit:v1                   main*```
 > ![image](https://github.com/pcwerk/lp-toolkit/assets/64550798/6f238e52-0077-498a-827e-3952d0784a11)
 
+[shant01](https://github.com/shant01):
+> Update frontend, backend and top-level README.md files with proper instructions
 
-# Issue 9
-[deep06bhakta](https://github.com/deep06bhakta) :
+[pcwerk](https://github.com/pcwerk): 
+> @Irha1520 are we good to close this ticket?
 
+[Irha1520](https://github.com/Irha1520): 
+> updated docker instructions in the `README.md` fiies
+
+
+# [Basic Front-End UI #9](https://github.com/pcwerk/lp-toolkit/issues/9)
+
+[deep06bhakta](https://github.com/deep06bhakta):
 > ## Requirements
 > *  Show input box and respond after submit click @shant01
 > *  ~Build instruction @Irha1520~
