@@ -75,35 +75,39 @@ lp-toolkit is a research based project made for developers to easily build their
 > * Identify the solutions to overcome the technical hurdles.
 
 ### 2.2 Product Perspective
-lp-toolkit is compiled and executed using Docker which is a software that hosts containers. The user's browser is used to show the user interface. lp-toolkit is similar in concept to chatGPT or google bard. Other products similar to what lp-toolkit want to achieve is ChatClient an online tool that allow users to build their own AI chatbot.
+lp-toolkit is built and ran using Docker which is a software that hosts containers. The user's browser is used to show the user interface. lp-toolkit is similar in concept to chatGPT or google bard. Other products similar to what lp-toolkit want to achieve is ChatClient an online tool that allow users to build their own AI chatbot.
 > This section should show how the software may relate to other products.  If the software is completely independent of any other products / systems, you should also mention that here.  
 > If the SRS describes software that is a component of a larger system, this section should describe how the requirements of this software relate to the larger system.  Be sure to mention and identify interfaces between the larger system and the software that this SRS defines.
 > This section should also mention how the software in this SRS compares to similar systems currently on the market (if any exist).  Mention similarities / differences / motivations for creating this software when compared to an existing product.  If the software is a completely new innovation, be sure to mention that as well.
 > You may provide a block diagram here showing the major components of the larger system, external interfaces, and how your software fits in with the larger system.  This is NOT a design or architecture picture.  It is simply here to provide a context for the reader to understand where your software fits with the larger system.  Your software should be shown as a black box.  Remember, it is the purpose of the Software Design Document to present the internal workings of your product.
 
 ### 2.3 Product Functions
-This section provides a summary of the major functions that the software will perform.  The functions should be organized in a way that makes them understandable to the customer / client or anyone who is reading this document.
-You can provide a bullet list summary of each function and / or provide simple diagrams to show the different functions and their relationships.  Again, these diagrams do not show the design of the product, just the relationships between the functions.
-Again, describe what the functions of the system need to do, not how you are going to implement them.
+
+
+> This section provides a summary of the major functions that the software will perform.  The functions should be organized in a way that makes them understandable to the customer / client or anyone who is reading this document.
+> You can provide a bullet list summary of each function and / or provide simple diagrams to show the different functions and their relationships.  Again, these diagrams do not show the design of the product, just the relationships between the functions.
+> Again, describe what the functions of the system need to do, not how you are going to implement them.
 
 ### 2.4 User Classes and Characteristics
-Identify the various user classes that you anticipate will use this product. User classes may be differentiated based on frequency of use, subset of product functions used, technical expertise, security or privilege levels, educational level, or experience. Describe the pertinent characteristics of each user class. Certain requirements may pertain only to certain user classes. Distinguish the most important user classes for this product from those who are less important.
+There are to user levels regular users and admin users. Regular users would have access to the browser web page with the chat user interface displayed. Admin users will have access to what regular users have and the admin user interface web page.
+> Identify the various user classes that you anticipate will use this product. User classes may be differentiated based on frequency of use, subset of product functions used, technical expertise, security or privilege levels, educational level, or experience. Describe the pertinent characteristics of each user class. Certain requirements may pertain only to certain user classes. Distinguish the most important user classes for this product from those who are less important.
 
 ### 2.5 Operating Environment
-Provide details on the environment in which the software will live.  This should include the hardware platform, operating system, and any other software components or applications that will affect your software and which have to coexist with your software.
+lp-toolkit is displayed on a web browser. It is executed using docker although not required it is highly recommended. Commands used to build and run lp-toolkit are executed on the user's command line/terminal.
+> Provide details on the environment in which the software will live.  This should include the hardware platform, operating system, and any other software components or applications that will affect your software and which have to coexist with your software.
 
 ### 2.6 Design and Implementation Constraints
-Give a general description of any items that will influence the ability of the software developers to implement the product.  These can include things such as:
-* Regulatory policies within the organization that may affect development the software.
-* Hardware limitations
-* Interfaces with other applications
-* Parallel operation
-* Higher-order language requirements
-* Reliability requirements
-* Safety and security considerations.
-* Memory Constraints
 
-Be sure to list any constraints that will affect the software.  Generally this is to give an overview of any non-functional requirements that will be detailed in a later section.
+> Give a general description of any items that will influence the ability of the software developers to implement the product. These can include things such as:   
+> * Regulatory policies within the organization that may affect development the software.   
+> * Hardware limitations   
+> * Interfaces with other applications   
+> * Parallel operation   
+> * Higher-order language requirements   
+> * Reliability requirements   
+> * Safety and security considerations.   
+> * Memory Constraints   
+> Be sure to list any constraints that will affect the software.  Generally this is to give an overview of any non-functional requirements that will be detailed in a later section.
 
 ### 2.7 User Documentation
 Instructions for building and running lp-toolkit will be provided in the README.md files in main directory. Build and run instructions for sub directories(frontend, backend, langchain, etc.) are also provided in README.md file in respective sub directories. 
