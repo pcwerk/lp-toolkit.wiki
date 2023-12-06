@@ -1,7 +1,7 @@
 
 # Software Requirements Specification for Behavioral Cognition Project
 
-Version < Insert version number here... > approved
+Version 1.0 approved
 
 Prepared by Deep Bhakta, Yizhang Cao, Iris Ha, Erick Agustin Herrera, Shant Hovagimian, Daniel Ontiveros, Jorge Pena, Arturo Rodriguez, David Santini, Izeth Torres
 
@@ -16,10 +16,8 @@ September 22, 2023
 ## Revision History
 | Name | Date | Reason For Changes | Version |
 | ---- | ---- | ------------------ | ------- |
-| placeholder |      |                    |         |
-
-
-
+| Iris Ha |  12/4/2023  |   Starting Documentation   | 1.0 |
+|   |   |   |   |
 
 > Add rows as necessary when the document is revised.  This document should be consistently updated and maintained throughout your project.  If ANY requirements are changed, added, removed, etc., immediately revise your document.
 
@@ -32,21 +30,27 @@ September 22, 2023
 The Introduction section of the Software Requirements Specifications (SRS) document should give an overview of the entire document.  As you write this document, remember that the purpose of this document is to tell software engineers WHAT the software is supposed to do.  The details on HOW the software will be implemented should be specified in the Software Design Document (SDD).
 
 ### 1.1 Purpose
-Identify the purpose of this document and the product whose software requirements are specified in this document.  Be sure to mention the version / revision / release number of the software and also mention if the document covers all aspects of the software or only a small part of the software.  Do not iterate over the table of contents here.  Give a general overview of what this document contains.
+Behavioral Cognition documentation for the language processing toolkit(lp-toolkit) version 1.0. This document will go over everything there is about lp-toolkit from the usage to restrictions. 
+> Identify the purpose of this document and the product whose software requirements are specified in this document.  Be sure to mention the version / revision / release number of the software and also mention if the document covers all aspects of the software or only a small part of the software.  Do not iterate over the table of contents here.  Give a general overview of what this document contains.
 
 ### 1.2 Intended Audience and Reading Suggestions
-This section should mention what types of readers the document is intended for such as developers, project managers, marketing staff, users, testers, and documentation writers.
-Describe what this SRS contains and how it is organized.  If each type of reader should interpret this document differently, give a suggested reading sequence for the document that is relevant to that particular reader type.  Example: A tester might only be interested in the detailed requirements list, or the marketing staff may only be interested in the very high level descriptions of the project.
+
+> This section should mention what types of readers the document is intended for such as developers, project managers, marketing staff, users, testers, and documentation writers.
+> Describe what this SRS contains and how it is organized.  If each type of reader should interpret this document differently, give a suggested reading sequence for the document that is relevant to that particular reader type.  Example: A tester might only be interested in the detailed requirements list, or the marketing staff may only be interested in the very high level descriptions of the project.
 
 ### 1.3  Product Scope
-In this section:
-    • Identify the software product(s) the be produced by name.
-    • Explain what the software will do.  If necessary mention what the software will not do.
-    • Describe how the software will be used once released, include benefits of the software, 	objectives, goals, etc.
-This section should give a high-level summary of the software.  Do not list all of the requirements here.
+lp-toolkit simplifies AI development for developers, allowing them to create their own AI solutions without requiring a comprehensive understanding of AI principles. The goal of lp-toolkit is to be a toolkit with batteries included. Easy to grasp how to use in a short time. 
+
+> In this section:   
+>     • Identify the software product(s) the be produced by name.   
+>     • Explain what the software will do.  If necessary mention what the software will not do.   
+>     • Describe how the software will be used once released, include benefits of the software, objectives, goals, etc.   
+> This section should give a high-level summary of the software.  Do not list all of the requirements here.
 
 ### 1.4 Definitions, Acronyms, and Abbreviations
-Provide definitions for any relevant terms, acronyms, and abbreviations that are necessary to understand the SRS document.  This information may be listed here, in an appendix at the end of the document, or in a completely separate document.  If the information is not directly listed in this section provide a note that specifies where the information can be found.
+* LLM (Large Language Model)
+* AI (Artificial Intelligence) 
+> Provide definitions for any relevant terms, acronyms, and abbreviations that are necessary to understand the SRS document.  This information may be listed here, in an appendix at the end of the document, or in a completely separate document.  If the information is not directly listed in this section provide a note that specifies where the information can be found.
 
 ### 1.5 References
 This section should provide the following:
@@ -64,16 +68,18 @@ References may include items such as: user interface style guides, contracts, st
 This section explains the general facts that affect the software and its requirements.  You should not state any specific requirements in this section.  Here you will provide a background for the actual list of requirements that will be defined in section 4.  The point in this section, is to give a high level description of the requirements in plain English for the benefit of the customer / client.
 
 ### 2.1 System Analysis
-This section should describe the overall problem the software is design to solve, and the general approach identified or selected to solve it. In particular, this section should:
-* Define and articulate the goals of the project.
-* Present an analysis which identifies all major technical hurdles associated with carrying the project through to completion.
-* Identify the solutions to overcome the technical hurdles.
+lp-toolkit is a research based project made for developers to easily build their own AI. Built with batteries included meaning the developer can use any LLM they desire to build their AI.
+> This section should describe the overall problem the software is design to solve, and the general approach identified or selected to solve it. In particular, this section should:
+> * Define and articulate the goals of the project.
+> * Present an analysis which identifies all major technical hurdles associated with carrying the project through to completion.
+> * Identify the solutions to overcome the technical hurdles.
 
 ### 2.2 Product Perspective
-This section should show how the software may relate to other products.  If the software is completely independent of any other products / systems, you should also mention that here.  
-If the SRS describes software that is a component of a larger system, this section should describe how the requirements of this software relate to the larger system.  Be sure to mention and identify interfaces between the larger system and the software that this SRS defines.
-This section should also mention how the software in this SRS compares to similar systems currently on the market (if any exist).  Mention similarities / differences / motivations for creating this software when compared to an existing product.  If the software is a completely new innovation, be sure to mention that as well.
-You may provide a block diagram here showing the major components of the larger system, external interfaces, and how your software fits in with the larger system.  This is NOT a design or architecture picture.  It is simply here to provide a context for the reader to understand where your software fits with the larger system.  Your software should be shown as a black box.  Remember, it is the purpose of the Software Design Document to present the internal workings of your product.
+lp-toolkit is compiled and executed using Docker which is a software that hosts containers. The user's browser is used to show the user interface. lp-toolkit is similar in concept to chatGPT or google bard. Other products similar to what lp-toolkit want to achieve is ChatClient an online tool that allow users to build their own AI chatbot.
+> This section should show how the software may relate to other products.  If the software is completely independent of any other products / systems, you should also mention that here.  
+> If the SRS describes software that is a component of a larger system, this section should describe how the requirements of this software relate to the larger system.  Be sure to mention and identify interfaces between the larger system and the software that this SRS defines.
+> This section should also mention how the software in this SRS compares to similar systems currently on the market (if any exist).  Mention similarities / differences / motivations for creating this software when compared to an existing product.  If the software is a completely new innovation, be sure to mention that as well.
+> You may provide a block diagram here showing the major components of the larger system, external interfaces, and how your software fits in with the larger system.  This is NOT a design or architecture picture.  It is simply here to provide a context for the reader to understand where your software fits with the larger system.  Your software should be shown as a black box.  Remember, it is the purpose of the Software Design Document to present the internal workings of your product.
 
 ### 2.3 Product Functions
 This section provides a summary of the major functions that the software will perform.  The functions should be organized in a way that makes them understandable to the customer / client or anyone who is reading this document.
@@ -100,7 +106,9 @@ Give a general description of any items that will influence the ability of the s
 Be sure to list any constraints that will affect the software.  Generally this is to give an overview of any non-functional requirements that will be detailed in a later section.
 
 ### 2.7 User Documentation
-List any user documentation (user manuals, online guides, tutorials, etc) that will be delivered along with the software.  Specify in what format each document will given.
+Instructions for building and running lp-toolkit will be provided in the README.md files in main directory. Build and run instructions for sub directories(frontend, backend, langchain, etc.) are also provided in README.md file in respective sub directories. 
+  
+> List any user documentation (user manuals, online guides, tutorials, etc) that will be delivered along with the software.  Specify in what format each document will given.
 
 ### 2.8 Assumptions and Dependencies
 List any other factors that may affect the requirements stated in this document.  These are not design constraints (as mentioned above) but are factors that if changed will affect the requirements.  
