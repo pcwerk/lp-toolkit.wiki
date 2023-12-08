@@ -205,8 +205,8 @@ Class inheritance: parent or child classes.
 
 
 ## 8. Database Design
-
-Include details about any databases used by the software. Include tables and descriptions.
+The database used in this project is MongoDB, a NoSQL database that offers high flexibility and scalability. Below are the details of the database design, including the structure of collections and documents, key fields, indexing strategies, and relationships between different data entities.
+This database design aims to support the project's current needs while allowing for flexibility and scalability as the project grows and evolves.
 
 ## 9. User Interface
 The user interface is the application, from the point of view of the users.  Do your classes and their interactions (the logical and process views) impose restrictions on the user interface?  Would removing some of these restrictions improve the user interface?  Use some form of user interface flow model to provide an overview of the UI steps and flows. Don't go into too much refinement. You should include screen shots or wireframe layouts of significant pages or dialog elements. Make sure to indicate which of the system level modules or components that each of these user interface elements is interacting with.
