@@ -32,7 +32,9 @@ This software design document is for lp-toolkit version 1.0. This document will 
 Describe any standards or typographical conventions that were followed when writing this SRS, such as fonts or highlighting that have special significance. For example, state whether priorities for higher-level requirements are assumed to be inherited by detailed requirements, or whether every requirement statement is to have its own priority.
 
 ### 1.3 Intended Audience and Reading Suggestions
-Describe the different types of reader that the document is intended for, such as developers, project managers, marketing staff, users, testers, and documentation writers. Describe what the rest of this SRS contains and how it is organized. Suggest a sequence for reading the document, beginning with the overview sections and proceeding through the sections that are most pertinent to each reader type.
+Document’s audience is for developers, users and testers for this software. This document will give a more detailed overview of the project, giving information about its goal, overall architecture and technical information.
+
+> Describe the different types of reader that the document is intended for, such as developers, project managers, marketing staff, users, testers, and documentation writers. Describe what the rest of this SRS contains and how it is organized. Suggest a sequence for reading the document, beginning with the overview sections and proceeding through the sections that are most pertinent to each reader type.
 
 ### 1.4 System Overview
 There will be a frontend, backend, and langchain containers. Frontend displays chat box on the browser. Backend connects to the frontend, MongoDB, and langchain. langchain container will have the vectorizer, langchain and other mirco-services.
@@ -70,9 +72,9 @@ These may concern such issues as:
 > You will not need to include all of these. Only the ones that will influence the design of your software
 
 ### 2.3 Goals and Guidelines
-Goal lp-toolkit wished to achieve is to be easy to use, quick to pick up, and have batteries included.
+lp-toolkit's overarching ambition is to embody accessibility, expedited learning curves, and comprehensive inclusivity—focusing on being effortlessly navigable, swiftly adoptable, and encompassing all necessary components for users. Striving to be user-friendly, it aims to minimize complexities, ensuring a seamless onboarding experience. Embracing the "batteries included" ethos, it aspires to offer a holistic package, minimizing external dependencies, and empowering users with the necessary tools and resources readily available within the toolkit environment.
 #### Batteries included
-Use any desire LLM(langchain, llama, openAI, etc.) by using a simple API call. Not needing to go through the hassle of learning how the LLM works.
+Any LLM(langchain, llama, openAI, etc.) can be used by using a simple API call. This allows users to easily use the software with minimal LLM knowledge.
 > Describe any goals, guidelines, principles, or priorities which dominate or embody the design of the system's software. For each such goal or guideline, unless it is implicitly obvious, describe the reason for its desirability. Feel free to state and describe each goal in its own subsubsection if you wish. Such goals might be:
 > * The KISS principle ("Keep it simple stupid!")
 > * The Software has a mandatory delivery date that must be met (end of the cd3337 class)
@@ -80,13 +82,13 @@ Use any desire LLM(langchain, llama, openAI, etc.) by using a simple API call. N
 > * The product should work, look, or "feel" like an existing product
 
 ### 2.4 Development Methods
-
+Dynamic development in a research project signifies an iterative and adaptable approach, embracing flexibility and evolution as foundational principles. It involves an agile methodology, allowing for continuous refinement, exploration, and adaptation of project components as new insights, technologies, or findings emerge. This approach enables the project to respond swiftly to changing requirements, novel discoveries, or user feedback, fostering innovation and ensuring that the project stays at the forefront of advancements in its field.
 > Briefly describe the method or approach used for this software design. If one or more formal/published methods were adopted or adapted, then include a reference to a more detailed description of these methods. If several methods were seriously considered, then each such method should be mentioned, along with a brief explanation of why all or part of it was used or not used.   
 > These would be things such as the ‘Water Fall Development’ methods, ‘Agile Development’, ‘Unplanned Mad Scramble Development’, or other development models and variations. Describe how these were applied in the case of your project.
 
 
 ## 3. Architectural Strategies
-Using docker to separate the frontend, backend, and langchain into their own containers. Which allows us to use JavaScript in the front and backend while using python in langchain. MongoDB is used for noSQL which makes it flexible in the data that can be stored.
+Docker is used to separate the frontend, backend, and langchain onto their own containers. This allows the use of JavaScript for the front and backend while using python in langchain. MongoDB is used for its noSQL database which makes the data flexible and easy to work with and allows for scalability.
 > Describe any design decisions and/or strategies that affect the overall organization of the system and its higher-level structures. These strategies should provide insight into the key abstractions and mechanisms used in the system architecture. Describe the reasoning employed for each decision and/or strategy (possibly referring to previously stated design goals and principles) and how any design goals or priorities were balanced or traded-off. Such decisions might concern (but are not limited to) things like the following:
 > * Use of a particular type of product (programming language, database, library, etc. ...)
 > * Reuse of existing software components to implement various parts/features of the system
@@ -120,13 +122,13 @@ When the user inputs a query into the chat box it is sent over from the cloud to
 Describe any design policies and/or tactics that do not have sweeping architectural implications (meaning they would not significantly affect the overall organization of the system and its high-level structures), but which nonetheless affect the details of the interface and/or implementation of various aspects of the system. Make sure that when describing a design decision that you also discuss any other significant alternatives that were considered, and your reasons for rejecting them (as well as your reasons for accepting the alternative you finally chose). Such decisions might concern (but are not limited to) things like the following (Must include 5.1, 5.2, and 5.3. The rest of these categories or custom ones can be added as needed.):
 
 ### 5.1 Choice of which specific products used
-(IDE, compiler, interpreter, database, library, etc. ...)
+Visual Studio Code. MongoDB. Docker. JavaScript. LangChain. Tailwind.
+> (IDE, compiler, interpreter, database, library, etc. ...)
 ### 5.2 Plans for ensuring requirements traceability
 ...Describe...
 
 ### 5.3 Plans for testing the software
-
-…Describe…
+Using Jest to unit test critical functions and modules. Playwright for end-to-end testing to ensure user facing functions are working. CD/CI to automatically test and push the repository, pull requests, etc..
 
 5.# Engineering trade-offs  
 	…Describe…
