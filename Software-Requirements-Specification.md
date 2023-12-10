@@ -27,13 +27,14 @@ September 22, 2023
 
 
 ## 1.  Introduction
-The Introduction section of the Software Requirements Specifications (SRS) document should give an overview of the entire document.  As you write this document, remember that the purpose of this document is to tell software engineers WHAT the software is supposed to do.  The details on HOW the software will be implemented should be specified in the Software Design Document (SDD).
+Computer science senior design project partnering with Behavioral Cognition to make a toolkit that makes creating language processing easier.  The language processing tool kit (lp toolkit) is made to be easy to use without needing the knowledge of how to build a web application and AI. At the current stage lp toolkit is a simple chat box that can answer simple questions using langchain openAI. 
 
 ### 1.1 Purpose
 Behavioral Cognition documentation for the language processing toolkit(lp-toolkit) version 1.0. This document will go over everything there is about lp-toolkit from the usage to restrictions. 
 > Identify the purpose of this document and the product whose software requirements are specified in this document.  Be sure to mention the version / revision / release number of the software and also mention if the document covers all aspects of the software or only a small part of the software.  Do not iterate over the table of contents here.  Give a general overview of what this document contains.
 
 ### 1.2 Intended Audience and Reading Suggestions
+This document is intended for developers and those interested in AI. For developers using lp-toolkit for personal use it is recommended to go through sections 1-5. For developers using it for business related purposes it is recommended to go through sections 1-6. For those interested in AI and intend to use lp-toolkit to build your own chatbot it is recommended to go through sections 2,3 & 4.
 
 > This section should mention what types of readers the document is intended for such as developers, project managers, marketing staff, users, testers, and documentation writers.
 > Describe what this SRS contains and how it is organized.  If each type of reader should interpret this document differently, give a suggested reading sequence for the document that is relevant to that particular reader type.  Example: A tester might only be interested in the detailed requirements list, or the marketing staff may only be interested in the very high level descriptions of the project.
@@ -50,6 +51,7 @@ lp-toolkit simplifies AI development for developers, allowing them to create the
 ### 1.4 Definitions, Acronyms, and Abbreviations
 * LLM (Large Language Model)
 * AI (Artificial Intelligence) 
+* language processing toolkit (lp-toolkit)
 > Provide definitions for any relevant terms, acronyms, and abbreviations that are necessary to understand the SRS document.  This information may be listed here, in an appendix at the end of the document, or in a completely separate document.  If the information is not directly listed in this section provide a note that specifies where the information can be found.
 
 ### 1.5 References
@@ -65,35 +67,41 @@ References may include items such as: user interface style guides, contracts, st
 
 
 ## 2. Overall Description
-This section explains the general facts that affect the software and its requirements.  You should not state any specific requirements in this section.  Here you will provide a background for the actual list of requirements that will be defined in section 4.  The point in this section, is to give a high level description of the requirements in plain English for the benefit of the customer / client.
+Computer science senior design project partnering with Behavioral Cognition to make a toolkit that makes creating language processing easier.  The language processing tool kit (lp toolkit) is made to be easy to use without needing the knowledge of how to build a web application and AI. At the current stage lp toolkit is a simple chat box that can answer simple questions using langchain openAI.
+> This section explains the general facts that affect the software and its requirements.  You should not state any specific requirements in this section.  Here you will provide a background for the actual list of requirements that will be defined in section 4.  The point in this section, is to give a high level description of the requirements in plain English for the benefit of the customer / client.
 
 ### 2.1 System Analysis
-lp-toolkit is a research based project made for developers to easily build their own AI. Built with batteries included meaning the developer can use any LLM they desire to build their AI.
+lp-toolkit stands as a research-driven endeavor crafted specifically to cater to developers, offering them a streamlined avenue to construct their personalized AI systems. Designed with a "batteries included" approach, it provides developers the flexibility to integrate any Language Model they prefer into their AI projects. This approach liberates developers from model constraints, enabling them to harness the power of diverse Language Models to tailor AI solutions that precisely meet their unique requirements and objectives.
 > This section should describe the overall problem the software is design to solve, and the general approach identified or selected to solve it. In particular, this section should:
 > * Define and articulate the goals of the project.
 > * Present an analysis which identifies all major technical hurdles associated with carrying the project through to completion.
 > * Identify the solutions to overcome the technical hurdles.
 
 ### 2.2 Product Perspective
-lp-toolkit is built and ran using Docker which is a software that hosts containers. The user's browser is used to show the user interface. lp-toolkit is similar in concept to chatGPT or google bard. Other products similar to what lp-toolkit want to achieve is ChatClient an online tool that allow users to build their own AI chatbot.
+lp-toolkit operates within a Docker environment, leveraging containerization for its build and execution processes, while the user interface is accessed through standard web browsers. Conceptually akin to platforms like ChatGPT and Google Bard, lp-toolkit aligns itself with these AI-driven tools in offering a user-friendly interface for specific tasks. In a similar vein, ChatClient stands as another product in the realm of lp-toolkit's objectives, providing an online platform where users can construct personalized AI chatbots, reflecting a shared goal of empowering users in harnessing AI capabilities for their needs.
 > This section should show how the software may relate to other products.  If the software is completely independent of any other products / systems, you should also mention that here.  
 > If the SRS describes software that is a component of a larger system, this section should describe how the requirements of this software relate to the larger system.  Be sure to mention and identify interfaces between the larger system and the software that this SRS defines.
 > This section should also mention how the software in this SRS compares to similar systems currently on the market (if any exist).  Mention similarities / differences / motivations for creating this software when compared to an existing product.  If the software is a completely new innovation, be sure to mention that as well.
 > You may provide a block diagram here showing the major components of the larger system, external interfaces, and how your software fits in with the larger system.  This is NOT a design or architecture picture.  It is simply here to provide a context for the reader to understand where your software fits with the larger system.  Your software should be shown as a black box.  Remember, it is the purpose of the Software Design Document to present the internal workings of your product.
 
 ### 2.3 Product Functions
-
+lp-toolkit has a chatbox where the user can enter a query and receive a response to the query.
 
 > This section provides a summary of the major functions that the software will perform.  The functions should be organized in a way that makes them understandable to the customer / client or anyone who is reading this document.
 > You can provide a bullet list summary of each function and / or provide simple diagrams to show the different functions and their relationships.  Again, these diagrams do not show the design of the product, just the relationships between the functions.
 > Again, describe what the functions of the system need to do, not how you are going to implement them.
 
 ### 2.4 User Classes and Characteristics
-There are to user levels regular users and admin users. Regular users would have access to the browser web page with the chat user interface displayed. Admin users will have access to what regular users have and the admin user interface web page.
+In the lp-toolkit ecosystem, two distinct user levels define the access and functionalities available: regular users and admin users. Regular users are granted access to the browser-based chat user interface, providing them with the primary interaction platform for utilizing the toolkit's features. This interface offers a streamlined experience tailored to meet the specific needs and tasks of regular users, facilitating their engagement with the toolkit's functionalities.
+In contrast, admin users enjoy elevated access privileges that encompass not only the regular user interface but also an additional admin user interface web page. This expanded access empowers admin users with enhanced functionalities, allowing them to oversee and manage various aspects of the toolkit. Through the admin interface, they gain control over administrative tasks, such as user management, system configurations, and potentially additional tools or settings exclusive to administrative roles.
+By differentiating between regular and admin users, the lp-toolkit ensures a tailored experience for each user level, catering to their respective needs and responsibilities within the toolkit's environment. This hierarchical structure aims to optimize usability while providing necessary controls and capabilities to effectively manage the toolkit's operations.
+
 > Identify the various user classes that you anticipate will use this product. User classes may be differentiated based on frequency of use, subset of product functions used, technical expertise, security or privilege levels, educational level, or experience. Describe the pertinent characteristics of each user class. Certain requirements may pertain only to certain user classes. Distinguish the most important user classes for this product from those who are less important.
 
 ### 2.5 Operating Environment
-lp-toolkit is displayed on a web browser. It is executed using docker although not required it is highly recommended. Commands used to build and run lp-toolkit are executed on the user's command line/terminal.
+The lp-toolkit is a versatile web-based tool designed for seamless execution via standard web browsers. It harnesses the power of Docker, offering a robust environment for users to optimize workflows and streamline processes. While Docker isn't mandatory for lp-toolkit, its utilization is highly recommended to ensure optimal performance and compatibility across diverse systems. Users engage with the toolkit through simple yet powerful commands executed within their command line or terminal environment. These commands encompass building and running lp-toolkit, providing users with the flexibility and control to navigate the system effortlessly.
+By leveraging Docker, lp-toolkit simplifies deployment while maintaining consistency across various platforms. This approach not only ensures a consistent operational environment but also simplifies the deployment process across different systems. By prioritizing accessibility and ease of use, lp-toolkit enables users, regardless of their technical expertise, to seamlessly integrate the toolkit into their workflows. This user-friendly approach fosters inclusivity, empowering a diverse range of users to benefit from lp-toolkit's resources and functionalities with minimal setup and maximum efficiency.
+
 > Provide details on the environment in which the software will live.  This should include the hardware platform, operating system, and any other software components or applications that will affect your software and which have to coexist with your software.
 
 ### 2.6 Design and Implementation Constraints
